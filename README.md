@@ -7,22 +7,30 @@ A 3D tower defense game developed in Unity using C#. Players defend their factor
 ### Game Overview
 Displays the main gameplay interface, including factory health, available resources, building options, and wave progression.
 
-![Game Overview](Screenshots/GameOverview.png)
+<p>
+  <img src="Screenshots/GameOverview.png" alt="Game Overview" width="700">
+</p>
 
 ### Grid-Based Building Placement
 Demonstrates the grid-based construction system and placement validation.
 
-![Building Placement](Screenshots/BuildingPlacement.png)
+<p>
+  <img src="Screenshots/BuildingPlacement.png" alt="Building Placement" width="700">
+</p>
 
 ### Enemy Defense
 Shows friendly units defending the factory against advancing enemy waves.
 
-![Enemy Defense](Screenshots/EnemyDefense.png)
+<p>
+  <img src="Screenshots/EnemyDefense.png" alt="Enemy Defense" width="700">
+</p>
 
 ### Resource Collection
 Demonstrates resource collectors and the option to configure automatic or manual deployment.
 
-![Resource Collection](Screenshots/ResourceCollection.png)
+<p>
+  <img src="Screenshots/ResourceCollection.png" alt="Resource Collection" width="700">
+</p>
 
 ## Features
 
