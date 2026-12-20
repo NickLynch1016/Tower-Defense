@@ -19,10 +19,10 @@ Shows friendly units defending the factory against advancing enemy waves.
 
 ![Enemy Defense](Screenshots/EnemyDefense.png)
 
-### Resource Management
+### Resource Collection
 Demonstrates resource collectors and the option to configure automatic or manual deployment.
 
-![Resource Management](Screenshots/ResourceManagement.png)
+![Resource Collection](Screenshots/ResourceCollection.png)
 
 ## Features
 
